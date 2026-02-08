@@ -7,13 +7,13 @@ import { getPosts } from "@/lib/blog/query";
 import type { Author, Post } from "@/types/blog";
 
 export const metadata: Metadata = {
-	title: "Blog - OpenCut",
+	title: "Blog - PutCut",
 	description:
-		"Read the latest news and updates about OpenCut, the free and open-source video editor.",
+		"Read the latest news and updates about PutCut, the free and open-source video editor.",
 	openGraph: {
-		title: "Blog - OpenCut",
+		title: "Blog - PutCut",
 		description:
-			"Read the latest news and updates about OpenCut, the free and open-source video editor.",
+			"Read the latest news and updates about PutCut, the free and open-source video editor.",
 		type: "website",
 	},
 };
@@ -25,7 +25,7 @@ export default async function BlogPage() {
 	return (
 		<BasePage
 			title="Blog"
-			description="Read the latest news and updates about OpenCut, the free and open-source video editor."
+			description="Read the latest news and updates about PutCut, the free and open-source video editor."
 		>
 			<div className="flex flex-col">
 				{data.posts.map((post) => (
